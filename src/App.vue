@@ -10,7 +10,7 @@ import Footer from './components/Footer.vue'
 </script>
 
 <template>
-  <div class="min-h-screen bg-[#fafafa] text-slate-800 font-sans selection:bg-violet-500/20">
+  <div class="min-h-screen bg-black text-white font-sans selection:bg-white/20 selection:text-white">
     <Navbar />
     
     <main>

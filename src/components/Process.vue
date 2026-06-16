@@ -46,20 +46,19 @@ const steps = [
 </script>
 
 <template>
-  <section id="proses" class="py-24 relative overflow-hidden bg-slate-50">
-    <!-- Background -->
-    <div class="absolute inset-0 bg-[#f8fafc]"></div>
-    <div class="glow-orb w-96 h-96 bg-violet-200/40 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
+  <section id="proses" class="py-24 relative overflow-hidden bg-neutral-950 text-white border-t border-neutral-900">
+    <!-- Background grid/glow -->
+    <div class="glow-orb w-96 h-96 bg-neutral-800/10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Header -->
       <div class="text-center mb-16">
-        <span class="section-label bg-white shadow-sm border-slate-200">Cara Kerja Kami</span>
-        <h2 class="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight mb-4">
+        <span class="section-label bg-neutral-900 border border-neutral-800 shadow-sm text-neutral-300">Cara Kerja Kami</span>
+        <h2 class="text-4xl sm:text-5xl font-black text-white tracking-tight mb-4">
           Proses yang<br />
           <span class="gradient-text">Transparan & Terstruktur</span>
         </h2>
-        <p class="text-slate-600 text-lg max-w-xl mx-auto">
+        <p class="text-neutral-400 text-lg max-w-xl mx-auto">
           Dari konsultasi hingga launch — setiap langkah dikerjakan dengan metodologi yang terbukti menghasilkan website berkualitas tinggi.
         </p>
       </div>
@@ -70,22 +69,22 @@ const steps = [
           v-for="step in steps"
           :key="step.num"
           :id="`step-${step.num}`"
-          class="relative glass-card glass-card-hover rounded-2xl p-7 bg-white"
+          class="relative glass-card glass-card-hover rounded-2xl p-8 bg-neutral-900/35 border border-neutral-900"
         >
-          <!-- Step number watermark -->
-          <div class="absolute top-4 right-5 text-6xl font-black text-slate-100 select-none leading-none z-0">
+          <!-- Step number watermark - large and elegant in dark grey -->
+          <div class="absolute top-4 right-5 text-7xl font-black text-neutral-800/25 select-none leading-none z-0">
             {{ step.num }}
           </div>
 
           <div class="relative z-10">
             <div class="text-3xl mb-4">{{ step.icon }}</div>
-            <div class="text-xs font-bold text-violet-600 mb-2 tracking-wider uppercase">Langkah {{ step.num }}</div>
-            <h3 class="text-lg font-bold text-slate-900 mb-3">{{ step.title }}</h3>
-            <p class="text-slate-600 text-sm leading-relaxed mb-4">{{ step.desc }}</p>
+            <div class="text-xs font-bold text-neutral-300 mb-2 tracking-wider uppercase">Langkah {{ step.num }}</div>
+            <h3 class="text-lg font-bold text-white mb-3">{{ step.title }}</h3>
+            <p class="text-neutral-400 text-sm leading-relaxed mb-5">{{ step.desc }}</p>
 
             <!-- Duration badge -->
-            <div class="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-700 bg-cyan-50 border border-cyan-200 px-3 py-1.5 rounded-full">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <div class="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-300 bg-neutral-900 border border-neutral-800 px-3 py-1.5 rounded-full">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                 <circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/>
               </svg>
               Estimasi: {{ step.duration }}
