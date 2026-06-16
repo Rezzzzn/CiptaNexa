@@ -42,8 +42,8 @@ const footerLinks = [
         <!-- Brand & Info -->
         <div class="lg:col-span-2">
           <a href="#" class="inline-flex items-center gap-2 group no-underline mb-6">
-            <div class="w-8 h-8 rounded-lg bg-white text-black flex items-center justify-center font-black transition-transform duration-300 group-hover:scale-105">
-              CN
+            <div class="w-8 h-8 rounded-lg bg-white text-black flex items-center justify-center overflow-hidden transition-transform duration-300 group-hover:scale-105">
+              <img src="../assets/logo.jpeg" alt="CiptaNexa Logo" class="w-full h-full object-cover" />
             </div>
             <span class="text-base font-bold text-white tracking-tight">
               Cipta<span class="text-neutral-450">Nexa</span>
@@ -85,13 +85,6 @@ const footerLinks = [
       <div class="border-t border-neutral-900 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
         <p class="text-neutral-500 text-xs sm:text-sm">
           &copy; {{ currentYear }} CiptaNexa. All rights reserved.
-        </p>
-        <p class="text-neutral-500 text-xs sm:text-sm flex items-center gap-1">
-          Dibuat dengan 
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="#ef4444" stroke="transparent">
-            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
-          </svg>
-          di Indonesia
         </p>
       </div>
 

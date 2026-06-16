@@ -66,7 +66,7 @@ const submitForm = () => {
                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
                   </svg>
                 </div>
-                <span>halo@ciptanexa.com</span>
+                <span>ciptanexastudio@gmail.com</span>
               </div>
               <div class="flex items-center gap-4 text-neutral-300 font-semibold text-sm">
                 <div class="w-10 h-10 rounded-full bg-neutral-900 border border-neutral-800 flex items-center justify-center text-white">
@@ -74,7 +74,7 @@ const submitForm = () => {
                     <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.8 9.72a19.79 19.79 0 01-3.07-8.67A2 2 0 012.71 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.69a16 16 0 006.29 6.29l1.06-1.06a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
                   </svg>
                 </div>
-                <span>+62 812-3456-7890 (WhatsApp)</span>
+                <span>+62 878-4222-4421(WhatsApp)</span>
               </div>
             </div>
           </div>

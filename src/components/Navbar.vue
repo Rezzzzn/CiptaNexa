@@ -52,8 +52,8 @@ onUnmounted(() => {
     <div class="max-w-7xl mx-auto flex items-center justify-between">
       <!-- Logo -->
       <a href="#" class="flex items-center gap-2 group no-underline">
-        <div class="w-8 h-8 rounded-lg bg-white text-black flex items-center justify-center font-black transition-transform duration-300 group-hover:scale-105">
-          CN
+        <div class="w-8 h-8 rounded-lg bg-white text-black flex items-center justify-center overflow-hidden transition-transform duration-300 group-hover:scale-105">
+          <img src="../assets/logo.jpeg" alt="CiptaNexa Logo" class="w-full h-full object-cover" />
         </div>
         <span class="text-base font-bold text-white tracking-tight">
           Cipta<span class="text-neutral-400">Nexa</span>
